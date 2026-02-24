@@ -1,0 +1,43 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 10px;
+    margin: 0;
+    min-width: 400px;
+}
+input{
+    border: 3px solid #222021;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 4px;
+}
+
+button{
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: whitesmoke;
+    border: 2px solid #222021;
+    background-color: #222021;
+    padding: 10px 20px 10px 20px;
+    display:flexbox;
+    
+}
+#delete-btn{
+    background-color: white;
+    border: 2px solid #222021;
+    color: #222021;
+
+}
+
+ol{
+    margin-top: 20px;
+    list-style: none;
+    padding-left: 0;
+}
+li{
+    margin-top: 5px;
+    
+}
+li a{
+    color: #222021;
+}
